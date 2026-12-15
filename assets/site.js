@@ -1,5 +1,6 @@
 // Намознома website: language switch + today's timetable from v1/bundle.json.
-// No cookies, no storage, no third-party requests. Language lives in ?lang=.
+// No cookies, no storage, no third-party requests. Tajik by default;
+// a chosen language lives in ?lang=.
 (function () {
   'use strict';
   var LANGS = ['tg', 'ru', 'en'];
@@ -7,9 +8,8 @@
 
   function pickLang() {
     var q = new URLSearchParams(location.search).get('lang');
-    if (LANGS.indexOf(q) >= 0) return q;
-    var nav = (navigator.language || '').slice(0, 2).toLowerCase();
-    return nav === 'ru' ? 'ru' : nav === 'en' ? 'en' : 'tg';
+    // Tajik by default, like the app; РУ and EN only when chosen.
+    return LANGS.indexOf(q) >= 0 ? q : 'tg';
   }
 
   function setLang(lang, push) {
