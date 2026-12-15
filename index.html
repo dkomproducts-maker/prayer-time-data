@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="tg" data-lang="tg"
+  data-title-tg="Намознома — вақтҳои намоз барои Тоҷикистон"
+  data-title-ru="Намознома — время намаза для Таджикистана"
+  data-title-en="Namoznoma — prayer times for Tajikistan">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Намознома — вақтҳои намоз барои Тоҷикистон</title>
+<meta name="description" content="Вақтҳои намоз барои шаҳрҳои Тоҷикистон аз рӯи ҷадвали Маркази исломии ҶТ. Ройгон, бе реклама ва бе сабти ном.">
+<meta name="theme-color" content="#F8F5EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1714" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/namoznoma-app-icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/onest.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="./" aria-label="Намознома">
+    <img src="assets/namoznoma-app-icon.svg" alt="" width="36" height="36">
+    <span>Намознома</span>
+  </a>
+  <div class="langs" role="group" aria-label="Забон / Язык / Language">
+    <button type="button" data-set="tg" aria-pressed="true" lang="tg">ТҶ</button>
+    <button type="button" data-set="ru" aria-pressed="false" lang="ru">РУ</button>
+    <button type="button" data-set="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</header>
+
+<main>
+  <section class="wrap hero">
+    <div>
+      <p class="eyebrow rise">
+        <span data-l="tg">Барнома барои Android ва iPhone дар омодасозист</span>
+        <span data-l="ru">Приложение для Android и iPhone готовится к выпуску</span>
+        <span data-l="en">App for Android and iPhone, coming soon</span>
+      </p>
+      <h1 class="rise">
+        <span data-l="tg">Вақтҳои намоз <img class="mark" src="assets/namoznoma-app-icon.svg" alt=""> <span class="soft">барои ҳар шаҳри Тоҷикистон</span></span>
+        <span data-l="ru">Время намаза <img class="mark" src="assets/namoznoma-app-icon.svg" alt=""> <span class="soft">для каждого города Таджикистана</span></span>
+        <span data-l="en">Prayer times <img class="mark" src="assets/namoznoma-app-icon.svg" alt=""> <span class="soft">for every city in Tajikistan</span></span>
+      </h1>
+      <p class="lead rise">
+        <span data-l="tg">«Намознома» вақтҳоеро нишон медиҳад, ки Маркази исломии Ҷумҳурии Тоҷикистон нашр мекунад, ва пеш аз ҳар намоз огоҳ мекунад.</span>
+        <span data-l="ru">«Намознома» показывает время, опубликованное Исламским центром Республики Таджикистан, и напоминает перед каждым намазом.</span>
+        <span data-l="en">Namoznoma shows the times published by the Islamic Center of the Republic of Tajikistan and reminds you before each prayer.</span>
+      </p>
+      <ul class="facts rise">
+        <li><span data-l="tg">Ройгон</span><span data-l="ru">Бесплатно</span><span data-l="en">Free</span></li>
+        <li><span data-l="tg">Бе реклама</span><span data-l="ru">Без рекламы</span><span data-l="en">No ads</span></li>
+        <li><span data-l="tg">Бе сабти ном</span><span data-l="ru">Без регистрации</span><span data-l="en">No sign-up</span></li>
+      </ul>
+    </div>
+
+    <div class="panel skeleton rise" id="today" aria-live="polite">
+      <div class="panel-head">
+        <label for="city"><span data-l="tg">Шаҳр · имрӯз</span><span data-l="ru">Город · сегодня</span><span data-l="en">City · today</span></label>
+        <select id="city"><option value="dushanbe">Душанбе</option></select>
+        <span class="date"></span>
+      </div>
+      <ol class="rows">
+        <li class="row"></li><li class="row"></li><li class="row"></li><li class="row"></li><li class="row"></li>
+      </ol>
+      <div class="panel-foot">
+        <p class="live"></p>
+        <p>
+          <span data-l="tg">Ҷадвалҳо давра ба давра нав мешаванд. Агар шубҳа дошта бошед, вақтро бо манбаи расмӣ ё масҷиди маҳаллӣ санҷед.</span>
+          <span data-l="ru">Расписания обновляются время от времени. Если сомневаетесь, сверьте время с официальным источником или местной мечетью.</span>
+          <span data-l="en">Timetables are updated from time to time. If in doubt, check the time with the official source or your local mosque.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2><span data-l="tg">Дар барнома</span><span data-l="ru">В приложении</span><span data-l="en">In the app</span></h2>
+    <ol class="features">
+      <li>
+        <h3><span data-l="tg">Имрӯз, тамоми моҳ ва Рамазон</span><span data-l="ru">Сегодня, весь месяц и Рамадан</span><span data-l="en">Today, the whole month and Ramadan</span></h3>
+        <p>
+          <span data-l="tg">Вақтҳои шаҳри интихобшуда барои имрӯз ва тамоми моҳ. Шаҳри наздиктаринро барнома дар худи телефон меёбад.</span>
+          <span data-l="ru">Время для выбранного города на сегодня и на весь месяц. Ближайший город приложение находит на самом телефоне.</span>
+          <span data-l="en">Times for your city, today and for the whole month. The app can find the nearest city on the phone itself.</span>
+        </p>
+      </li>
+      <li>
+        <h3><span data-l="tg">Огоҳӣ пеш аз намоз</span><span data-l="ru">Напоминание перед намазом</span><span data-l="en">Reminders before each prayer</span></h3>
+        <p>
+          <span data-l="tg">Вақти огоҳӣ, садо ва такрорро барои ҳамаи намозҳо якҷоя ё барои ҳар кадом алоҳида танзим кунед.</span>
+          <span data-l="ru">Время напоминания, звук и повтор можно настроить для всех намазов сразу или для каждого отдельно.</span>
+          <span data-l="en">Set the reminder time, sound and snooze for all prayers at once, or for each one separately.</span>
+        </p>
+      </li>
+      <li>
+        <h3><span data-l="tg">Манбаъ ҳамеша маълум</span><span data-l="ru">Источник всегда указан</span><span data-l="en">The source is always shown</span></h3>
+        <p>
+          <span data-l="tg">Вақтҳо аз ҷадвали Маркази исломӣ гирифта мешаванд. Агар барои шаҳр ҷадвали маҳаллӣ истифода шавад, номи тартибдиҳандааш нишон дода мешавад.</span>
+          <span data-l="ru">Время берётся из таблицы Исламского центра. Если для города используется местное расписание, указывается его составитель.</span>
+          <span data-l="en">Times come from the Islamic Center's table. Where a city uses a local timetable, its author is named.</span>
+        </p>
+      </li>
+      <li>
+        <h3><span data-l="tg">Бе интернет ҳам кор мекунад</span><span data-l="ru">Работает и без интернета</span><span data-l="en">Works offline</span></h3>
+        <p>
+          <span data-l="tg">Ҷадвал дар телефон нигоҳ дошта мешавад ва ҳангоми пайвастшавӣ нав мешавад.</span>
+          <span data-l="ru">Расписание хранится на телефоне и обновляется, когда есть связь.</span>
+          <span data-l="en">The timetable is kept on the phone and refreshed when you are online.</span>
+        </p>
+      </li>
+      <li>
+        <h3><span data-l="tg">Ҳеҷ чиз дар бораи шумо</span><span data-l="ru">Ничего о вас</span><span data-l="en">Nothing about you</span></h3>
+        <p>
+          <span data-l="tg">Сабти ном, реклама, харид ва таҳлилгар нест. Танзимот танҳо дар телефони шумо мемонанд.</span>
+          <span data-l="ru">Нет регистрации, рекламы, покупок и аналитики. Настройки остаются только на вашем телефоне.</span>
+          <span data-l="en">No sign-up, ads, purchases or analytics. Your settings stay on your phone.</span>
+        </p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap section">
+    <div class="split">
+      <h2><span data-l="tg">Хатогӣ дидед?</span><span data-l="ru">Заметили ошибку?</span><span data-l="en">Spotted an error?</span></h2>
+      <div>
+        <p>
+          <span data-l="tg">Дар барнома <strong>«Хатогӣ дар вақт?»</strong>-ро пахш кунед ва вақти дуруст ва манбаашро нависед. Мо ҷадвалро месанҷем ва ислоҳ мекунем.</span>
+          <span data-l="ru">Нажмите в приложении <strong>«Ошибка во времени?»</strong> и напишите правильное время и источник. Мы проверим и исправим расписание.</span>
+          <span data-l="en">In the app, tap <strong>«Хатогӣ дар вақт?»</strong> (Report an error) and write the correct time and its source. We will check and fix the timetable.</span>
+        </p>
+        <p>
+          <span data-l="tg">Агар мақомоти ваколатдор ё Маркази исломӣ тағйир ё хориҷ кардани ягон маълумотро талаб кунанд, мо онро иҷро мекунем.</span>
+          <span data-l="ru">Если уполномоченные органы или Исламский центр потребуют изменить или убрать какие-либо данные, мы это выполним.</span>
+          <span data-l="en">If the authorities or the Islamic Center ask us to change or remove any data, we will do so.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>
+    <span data-l="tg">«Намознома» танҳо ҷадвали вақтҳоро нишон медиҳад. Он ба Маркази исломӣ ва мақомоти давлатӣ вобаста нест ва аз ҷониби онҳо тасдиқ нашудааст.</span>
+    <span data-l="ru">«Намознома» показывает только расписание. Приложение не связано с Исламским центром и государственными органами и не одобрено ими.</span>
+    <span data-l="en">Namoznoma only shows the timetable. It is not affiliated with, or approved by, the Islamic Center or any government body.</span>
+  </p>
+  <nav>
+    <a href="privacy.html" data-keep-lang><span data-l="tg">Сиёсати махфият</span><span data-l="ru">Конфиденциальность</span><span data-l="en">Privacy</span></a>
+    <a href="https://shuroiulamo.tj" rel="noopener">shuroiulamo.tj</a>
+  </nav>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
